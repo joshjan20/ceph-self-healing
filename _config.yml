@@ -1,0 +1,3 @@
+theme: jekyll-theme-cayman
+title: Ceph Self-Healing, A Hands-On Failure Simulation
+description: What happens when a storage node fails, and how Ceph automatically recovers
